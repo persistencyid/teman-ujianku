@@ -1,0 +1,41 @@
+{
+  "name": "Teman Ujianku",
+  "short_name": "Teman Ujianku",
+  "description": "Materi rumit jadi mudah dipahami, sesuai usia anak. Ringkasan AI buku SD/MI, soal latihan, ceklis belajar, dan pengingat ulangan.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2563EB",
+  "background_color": "#EFF6FF",
+  "lang": "id",
+  "categories": ["education", "productivity", "kids"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Unggah Materi Baru",
+      "short_name": "Unggah",
+      "url": "./?tab=materi&action=upload",
+      "description": "Foto atau unggah halaman buku untuk diringkas AI"
+    },
+    {
+      "name": "Mulai Latihan Soal",
+      "short_name": "Latihan",
+      "url": "./?tab=latihan",
+      "description": "Kerjakan latihan soal interaktif sesuai kelas"
+    },
+    {
+      "name": "Jadwal Ulangan",
+      "short_name": "Jadwal",
+      "url": "./?tab=jadwal",
+      "description": "Lihat jadwal dan pengingat ulangan"
+    }
+  ]
+}

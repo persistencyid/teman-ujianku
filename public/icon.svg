@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#2563EB"/>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bgGrad)" stroke="#60A5FA" stroke-width="8"/>
+  <defs>
+    <linearGradient id="bgGrad" x1="60" y1="40" x2="452" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Open Book -->
+  <path d="M96 184C96 164.118 112.118 148 132 148H224C241.673 148 256 162.327 256 180V364C256 350.745 245.255 340 232 340H132C112.118 340 96 323.882 96 304V184Z" fill="#FFFFFF"/>
+  <path d="M416 184C416 164.118 399.882 148 380 148H288C270.327 148 256 162.327 256 180V364C256 350.745 266.745 340 280 340H380C399.882 340 416 323.882 416 304V184Z" fill="#EFF6FF"/>
+  <path d="M256 180V364" stroke="#93C5FD" stroke-width="8" stroke-linecap="round"/>
+  <!-- Book lines -->
+  <rect x="132" y="196" width="88" height="14" rx="7" fill="#BFDBFE"/>
+  <rect x="132" y="228" width="72" height="14" rx="7" fill="#DBEAFE"/>
+  <rect x="132" y="260" width="84" height="14" rx="7" fill="#DBEAFE"/>
+  <rect x="292" y="196" width="88" height="14" rx="7" fill="#93C5FD"/>
+  <rect x="292" y="228" width="76" height="14" rx="7" fill="#BFDBFE"/>
+  <rect x="292" y="260" width="60" height="14" rx="7" fill="#BFDBFE"/>
+  <!-- Sparkle / Star Badge -->
+  <circle cx="384" cy="144" r="56" fill="#F59E0B" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M384 110L393.5 131.5L417 134.5L399.5 150.5L404 173.5L384 162L364 173.5L368.5 150.5L351 134.5L374.5 131.5L384 110Z" fill="#FFFFFF"/>
+</svg>

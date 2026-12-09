@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Teman Ujianku Design System (UI/UX Pro Max: Claymorphism + Accessible EdTech)
+   ========================================================================== */
+:root {
+  /* Semantic Brand & Surface Tokens */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-on-primary: #FFFFFF;
+
+  --color-secondary: #F59E0B;
+  --color-secondary-soft: #FEF3C7;
+  --color-on-secondary: #0F172A;
+
+  --color-accent: #DB2777;
+  --color-accent-soft: #FCE7F3;
+  --color-on-accent: #FFFFFF;
+
+  --color-success: #047857;
+  --color-success-soft: #ECFDF5;
+  --color-on-success: #FFFFFF;
+
+  --color-background: #EFF6FF;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-muted: #F1F5FD;
+  --color-muted-foreground: #475569;
+  --color-border: #D8E5FC;
+
+  --color-destructive: #DC2626;
+  --color-destructive-soft: #FEF2F2;
+  --color-on-destructive: #FFFFFF;
+
+  --color-ring: #2563EB;
+
+  /* Typography */
+  --font-heading: "Fredoka", system-ui, -apple-system, sans-serif;
+  --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Noto Naskh Arabic", "Amiri", serif;
+
+  /* Tactile Claymorphism Elevation */
+  --shadow-clay-sm:
+    0 2px 0 0 rgba(37, 99, 235, 0.12),
+    0 4px 12px -2px rgba(15, 23, 42, 0.06);
+  --shadow-clay-md:
+    0 4px 0 0 rgba(37, 99, 235, 0.14),
+    0 10px 24px -4px rgba(15, 23, 42, 0.08);
+  --shadow-clay-amber:
+    0 4px 0 0 rgba(217, 119, 6, 0.25),
+    0 8px 18px -4px rgba(245, 158, 11, 0.2);
+  --shadow-clay-btn:
+    0 4px 0 0 #1D4ED8,
+    0 8px 16px -4px rgba(37, 99, 235, 0.35);
+
+  /* Motion Timing */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-foreground);
+    background-color: var(--color-background);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  button, a, [role="button"], input, select, textarea {
+    touch-action: manipulation;
+  }
+
+  button:not(:disabled),
+  a[href],
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  /* WCAG 2.2 AA/AAA High-Contrast Focus Indicator */
+  :focus-visible {
+    outline: 3px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.1;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile Claymorphism Card & Button Utilities */
+.clay-card {
+  background: var(--color-card);
+  border: 2px solid var(--color-border);
+  border-radius: 22px;
+  box-shadow: var(--shadow-clay-sm);
+  transition: transform 180ms var(--ease-spring), box-shadow 180ms var(--ease-spring), border-color 180ms ease;
+}
+
+.clay-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-clay-md);
+  border-color: #BFDBFE;
+}
+
+.clay-card-interactive:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.clay-btn-primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border: 2px solid #1D4ED8;
+  border-radius: 16px;
+  box-shadow: var(--shadow-clay-btn);
+  transition: transform 140ms var(--ease-spring), box-shadow 140ms var(--ease-spring), background-color 140ms ease;
+}
+
+.clay-btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.clay-btn-primary:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #1D4ED8;
+}
+
+.clay-btn-primary:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.clay-btn-secondary {
+  background: var(--color-card);
+  color: var(--color-foreground);
+  border: 2px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 3px 0 0 #DCE6F7;
+  transition: transform 140ms var(--ease-spring), box-shadow 140ms var(--ease-spring), background-color 140ms ease;
+}
+
+.clay-btn-secondary:hover:not(:disabled) {
+  background: var(--color-muted);
+}
+
+.clay-btn-secondary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #DCE6F7;
+}
+
+/* Safe-area spacing for mobile bottom nav */
+.pb-safe-nav {
+  padding-bottom: calc(5.75rem + env(safe-area-inset-bottom, 0px));
+}
+
+.bottom-nav-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print Stylesheet for Summary / Quiz / Key Exports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  .clay-card {
+    box-shadow: none !important;
+    border-color: #CBD5E1 !important;
+  }
+}
